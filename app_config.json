@@ -1,0 +1,73 @@
+{
+  "algorithms": {
+    "chatgpt": {
+      "display_name": "ChatGPT (GPT-4o)",
+      "script": "chatgpt_caller_parallel.py",
+      "model": "gpt-4o",
+      "cost_per_1k_input_tokens": 0.0025,
+      "cost_per_1k_output_tokens": 0.01,
+      "color": "#10a37f",
+      "description": "OpenAI's GPT-4o model with vision capabilities"
+    },
+    "deepseek": {
+      "display_name": "Deepseek Chat",
+      "script": "deepseek_caller_parallel.py",
+      "model": "deepseek-chat",
+      "cost_per_1k_input_tokens": 0.00014,
+      "cost_per_1k_output_tokens": 0.00028,
+      "color": "#5b6ee8",
+      "description": "Deepseek's chat model with competitive pricing"
+    },
+    "Qwen": {
+      "display_name": "Qwen 2.5 (Local)",
+      "script": "deepseek_local_parallel.py",
+      "model": "qwen2.5:7b",
+      "cost_per_1k_input_tokens": 0,
+      "cost_per_1k_output_tokens": 0,
+      "color": "#ff6b6b",
+      "description": "Qwen 2.5 7B model running locally via Ollama"
+    }
+  },
+  "bucket_config": {
+    "revenue-project-college": {
+      "ground_truth": "ground_college.csv",
+      "results_csv": "results_college.csv",
+      "display_name": "College Districts"
+    },
+    "revenue-project-csd": {
+      "ground_truth": "ground_csd.csv",
+      "results_csv": "results_csd.csv",
+      "display_name": "Community Service Districts"
+    },
+    "revenue-project-fire": {
+      "ground_truth": "ground_fire.csv",
+      "results_csv": "results_fire.csv",
+      "display_name": "Fire Districts"
+    },
+    "revenue-project-health": {
+      "ground_truth": "ground_health.csv",
+      "results_csv": "results_health.csv",
+      "display_name": "Health Districts"
+    },
+    "revenue-project-housing": {
+      "ground_truth": "ground_housing.csv",
+      "results_csv": "results_housing.csv",
+      "display_name": "Housing Districts"
+    },
+    "revenue-project-other": {
+      "ground_truth": "ground_other.csv",
+      "results_csv": "results_other.csv",
+      "display_name": "Other Districts"
+    },
+    "revenue-project-transit": {
+      "ground_truth": "ground_transit.csv",
+      "results_csv": "results_transit.csv",
+      "display_name": "Transit Districts"
+    },
+    "revenue-project-water": {
+      "ground_truth": "ground_water.csv",
+      "results_csv": "results_water.csv",
+      "display_name": "Water Districts"
+    }
+  }
+}
